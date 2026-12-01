@@ -9,7 +9,7 @@
 - [找獎補助（關鍵字搜尋）](https://www.grantking.tw/search.html)
 - [截止日曆](https://www.grantking.tw/deadlines.html)：依月份列出未截止計畫
 - [每週摘要：本週新開放／即將截止](https://www.grantking.tw/weekly.html)
-- [依主管機關](https://www.grantking.tw/agencies/)：99 個機關分類
+- [依主管機關](https://www.grantking.tw/agencies/)：276 個機關分類
 - [依申請對象](https://www.grantking.tw/audiences/)：企業、民間團體、學校研究、個人青年、政府機關
 - 單一計畫頁：https://www.grantking.tw/grants/<編號>.html，含主管機關、對象、截止日、狀態、原始公告連結
 
